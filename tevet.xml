@@ -332,32 +332,5 @@ Listen on Spotify - https://open.spotify.com/episode/1oFja2ImMUUvnINmRkIXPx
     <itunes:episode>12</itunes:episode>
     <itunes:explicit>false</itunes:explicit>
   </item>
-  <item>
-    <title>Restaurants Opening on Fast Days</title>
-    <description>When does serving food to someone who will sin become a prohibition? The stumbling block before the blind, when it is biblical and when only rabbinic, why Rav Ovadia Yoseph and others permit restaurants to stay open on a fast day, and the practice of kashrut authorities.
-
-Dayan Daniel Kada
-
-Notes based on the transcript - https://docs.google.com/document/d/1YJ3UOCCLKhWuskTiu9cI-v1EbTA2TWETu9T9cnHxDzA/edit?usp=sharing
-
-Listen on Spotify - https://open.spotify.com/episode/2i0YjSTWDe5iVppTfeDKfm
-
-▶ Watch on YouTube: https://youtu.be/KMH-F5NIfdY</description>
-    <itunes:summary>When does serving food to someone who will sin become a prohibition? The stumbling block before the blind, when it is biblical and when only rabbinic, why Rav Ovadia Yoseph and others permit restaurants to stay open on a fast day, and the practice of kashrut authorities.
-
-Dayan Daniel Kada
-
-Notes based on the transcript - https://docs.google.com/document/d/1YJ3UOCCLKhWuskTiu9cI-v1EbTA2TWETu9T9cnHxDzA/edit?usp=sharing
-
-Listen on Spotify - https://open.spotify.com/episode/2i0YjSTWDe5iVppTfeDKfm
-
-▶ Watch on YouTube: https://youtu.be/KMH-F5NIfdY</itunes:summary>
-    <enclosure url="https://media.rabbikada.com/2026/09/tevet-11-restaurants-opening-on-fast-days.mp3" length="2826827" type="audio/mpeg"/>
-    <guid isPermaLink="false">tevet-011</guid>
-    <pubDate>Fri, 11 Sep 2026 06:04:30 -0000</pubDate>
-    <itunes:duration>0:05:53</itunes:duration>
-    <itunes:episode>13</itunes:episode>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
 </channel>
 </rss>
