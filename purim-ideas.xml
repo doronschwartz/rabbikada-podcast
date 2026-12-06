@@ -153,5 +153,28 @@ Listen on Spotify - https://open.spotify.com/episode/44lVa5tizusuyQkvYdOr4d
     <itunes:episode>5</itunes:episode>
     <itunes:explicit>false</itunes:explicit>
   </item>
+  <item>
+    <title>Purim and the Pursuit of Kavod: Haman, Mordekhai and Esther | Festival Shiurim</title>
+    <description>Ahashverosh and Haman chase kavod through beauty, power and money, and end in conflict, while Mordekhai and Esther give weight to truth and are happy to give way to each other. Dayan Daniel Kada sets Purim in its history, explains why honour that cannot be shared is illusory, and shows how the small aleph of Vayikra turns chance into a call.
+
+Notes based on the transcript - https://docs.google.com/document/d/1P3ngePBq3WhBQ_miWCFunZia9mzQ9kZJ1bFv6p8nXeI/edit?usp=sharing
+
+Join Dayan Kada&#x27;s WhatsApp Community for all shiurim, classes &amp; live sessions - https://chat.whatsapp.com/CwnTjQnyBTRBRf27Y1CWsI
+
+▶ Watch on YouTube: https://youtu.be/HO8jyPhQFuQ</description>
+    <itunes:summary>Ahashverosh and Haman chase kavod through beauty, power and money, and end in conflict, while Mordekhai and Esther give weight to truth and are happy to give way to each other. Dayan Daniel Kada sets Purim in its history, explains why honour that cannot be shared is illusory, and shows how the small aleph of Vayikra turns chance into a call.
+
+Notes based on the transcript - https://docs.google.com/document/d/1P3ngePBq3WhBQ_miWCFunZia9mzQ9kZJ1bFv6p8nXeI/edit?usp=sharing
+
+Join Dayan Kada&#x27;s WhatsApp Community for all shiurim, classes &amp; live sessions - https://chat.whatsapp.com/CwnTjQnyBTRBRf27Y1CWsI
+
+▶ Watch on YouTube: https://youtu.be/HO8jyPhQFuQ</itunes:summary>
+    <enclosure url="https://media.rabbikada.com/2026/12/purim-ideas-005-purim-and-the-pursuit-of-kavod-haman-mordekhai-and-esth.mp3" length="19256252" type="audio/mpeg"/>
+    <guid isPermaLink="false">purim-ideas-HO8jyPhQFuQ</guid>
+    <pubDate>Sun, 06 Dec 2026 13:51:14 -0000</pubDate>
+    <itunes:duration>0:39:30</itunes:duration>
+    <itunes:episode>6</itunes:episode>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
 </channel>
 </rss>
