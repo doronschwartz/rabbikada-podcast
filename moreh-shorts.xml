@@ -141,5 +141,24 @@ Dayan Daniel Kada
     <itunes:episode>7</itunes:episode>
     <itunes:explicit>false</itunes:explicit>
   </item>
+  <item>
+    <title>The Moreh Began When One Student Left</title>
+    <description>The Rambam loved teaching his student; when the student left he felt a lack, and that is why he wrote the Moreh.
+Full class: https://youtu.be/yMLqA-bTwv8
+Dayan Daniel Kada
+
+▶ Watch on YouTube: https://youtu.be/E0Xk7Sbbg4I</description>
+    <itunes:summary>The Rambam loved teaching his student; when the student left he felt a lack, and that is why he wrote the Moreh.
+Full class: https://youtu.be/yMLqA-bTwv8
+Dayan Daniel Kada
+
+▶ Watch on YouTube: https://youtu.be/E0Xk7Sbbg4I</itunes:summary>
+    <enclosure url="https://media.rabbikada.com/2026/12/moreh-shorts-007-the-moreh-began-when-one-student-left.mp3" length="240308" type="audio/mpeg"/>
+    <guid isPermaLink="false">moreh-shorts-E0Xk7Sbbg4I</guid>
+    <pubDate>Wed, 23 Dec 2026 21:00:01 -0000</pubDate>
+    <itunes:duration>0:00:29</itunes:duration>
+    <itunes:episode>8</itunes:episode>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
 </channel>
 </rss>
