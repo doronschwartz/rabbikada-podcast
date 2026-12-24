@@ -192,5 +192,24 @@ Listen on Spotify: https://open.spotify.com/episode/35XhHuGGw0CMYcd8fMRW4v
     <itunes:episode>8</itunes:episode>
     <itunes:explicit>false</itunes:explicit>
   </item>
+  <item>
+    <title>The More You Describe God, the Less You Understand</title>
+    <description>Words like merciful and compassionate are not literal descriptions of God, and adding more words does not bring more understanding.
+Full class: https://youtu.be/enFARIS7WrE
+Dayan Daniel Kada
+
+▶ Watch on YouTube: https://youtu.be/V_sMpg05X6o</description>
+    <itunes:summary>Words like merciful and compassionate are not literal descriptions of God, and adding more words does not bring more understanding.
+Full class: https://youtu.be/enFARIS7WrE
+Dayan Daniel Kada
+
+▶ Watch on YouTube: https://youtu.be/V_sMpg05X6o</itunes:summary>
+    <enclosure url="https://media.rabbikada.com/2026/12/moreh-shorts-008-the-more-you-describe-god-the-less-you-understand.mp3" length="289868" type="audio/mpeg"/>
+    <guid isPermaLink="false">moreh-shorts-V_sMpg05X6o</guid>
+    <pubDate>Thu, 24 Dec 2026 12:00:14 -0000</pubDate>
+    <itunes:duration>0:00:35</itunes:duration>
+    <itunes:episode>9</itunes:episode>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
 </channel>
 </rss>
