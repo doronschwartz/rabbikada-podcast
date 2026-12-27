@@ -1356,5 +1356,26 @@ Listen on Spotify: https://open.spotify.com/episode/5utjd6yeZFzpzSPIgDKyNo
     <itunes:episode>58</itunes:episode>
     <itunes:explicit>false</itunes:explicit>
   </item>
+  <item>
+    <title>The Trap: I&#x27;ll Relax Once I Make My Number</title>
+    <description>Whoever says he will relax once he reaches a certain sum never does, because the more money you have the more you want.
+Full class on YouTube: Why Hold Back From What&#x27;s Allowed? An Introduction to Perishut | HaMaspik, Chapter 10 Part 1
+https://youtu.be/dR7rWs6ZsVs
+Dayan Daniel Kada
+
+▶ Watch on YouTube: https://youtu.be/eb8FHRm4jBA</description>
+    <itunes:summary>Whoever says he will relax once he reaches a certain sum never does, because the more money you have the more you want.
+Full class on YouTube: Why Hold Back From What&#x27;s Allowed? An Introduction to Perishut | HaMaspik, Chapter 10 Part 1
+https://youtu.be/dR7rWs6ZsVs
+Dayan Daniel Kada
+
+▶ Watch on YouTube: https://youtu.be/eb8FHRm4jBA</itunes:summary>
+    <enclosure url="https://media.rabbikada.com/2026/12/hamaspik-shorts-058-the-trap-i-ll-relax-once-i-make-my-number.mp3" length="204643" type="audio/mpeg"/>
+    <guid isPermaLink="false">hamaspik-shorts-eb8FHRm4jBA</guid>
+    <pubDate>Sun, 27 Dec 2026 13:00:14 -0000</pubDate>
+    <itunes:duration>0:00:27</itunes:duration>
+    <itunes:episode>59</itunes:episode>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
 </channel>
 </rss>

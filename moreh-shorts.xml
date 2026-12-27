@@ -373,5 +373,26 @@ Listen on Spotify: https://open.spotify.com/episode/2oiJGc6E3OUJibQm6KLQzs
     <itunes:episode>15</itunes:episode>
     <itunes:explicit>false</itunes:explicit>
   </item>
+  <item>
+    <title>Created in the Image of God: Mind, Not Body</title>
+    <description>Ṣelem does not mean a physical form; it means the essence, and the essence of a human is his intellect.
+Full class on YouTube: The Creation Narrative Reexamined: What Adam Truly Lost | Moreh Nevuchim §1 · Chapters 1-2
+https://youtu.be/00zVTTtGsYE
+Dayan Daniel Kada
+
+▶ Watch on YouTube: https://youtu.be/fROh9_6A4AU</description>
+    <itunes:summary>Ṣelem does not mean a physical form; it means the essence, and the essence of a human is his intellect.
+Full class on YouTube: The Creation Narrative Reexamined: What Adam Truly Lost | Moreh Nevuchim §1 · Chapters 1-2
+https://youtu.be/00zVTTtGsYE
+Dayan Daniel Kada
+
+▶ Watch on YouTube: https://youtu.be/fROh9_6A4AU</itunes:summary>
+    <enclosure url="https://media.rabbikada.com/2026/12/moreh-shorts-015-created-in-the-image-of-god-mind-not-body.mp3" length="323924" type="audio/mpeg"/>
+    <guid isPermaLink="false">moreh-shorts-fROh9_6A4AU</guid>
+    <pubDate>Sun, 27 Dec 2026 12:00:10 -0000</pubDate>
+    <itunes:duration>0:00:39</itunes:duration>
+    <itunes:episode>16</itunes:episode>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
 </channel>
 </rss>
