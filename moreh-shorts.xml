@@ -499,5 +499,26 @@ Dayan Daniel Kada
     <itunes:episode>21</itunes:episode>
     <itunes:explicit>false</itunes:explicit>
   </item>
+  <item>
+    <title>Why Intellect Alone Cannot Tell Good From Bad</title>
+    <description>Intellect tells true from false, like the sky is blue and two plus two is four; good and bad is a different kind of thing.
+Full class on YouTube: From Truth to Good and Evil: The Sin That Reshaped Human Perception | Moreh Nevuchim §1 · Chapter 2
+https://youtu.be/BusVeHxZD3g
+Dayan Daniel Kada
+
+▶ Watch on YouTube: https://youtu.be/bNrPYKmoHvc</description>
+    <itunes:summary>Intellect tells true from false, like the sky is blue and two plus two is four; good and bad is a different kind of thing.
+Full class on YouTube: From Truth to Good and Evil: The Sin That Reshaped Human Perception | Moreh Nevuchim §1 · Chapter 2
+https://youtu.be/BusVeHxZD3g
+Dayan Daniel Kada
+
+▶ Watch on YouTube: https://youtu.be/bNrPYKmoHvc</itunes:summary>
+    <enclosure url="https://media.rabbikada.com/2026/12/moreh-shorts-021-why-intellect-alone-cannot-tell-good-from-bad.mp3" length="227422" type="audio/mpeg"/>
+    <guid isPermaLink="false">moreh-shorts-bNrPYKmoHvc</guid>
+    <pubDate>Mon, 28 Dec 2026 22:00:06 -0000</pubDate>
+    <itunes:duration>0:00:28</itunes:duration>
+    <itunes:episode>22</itunes:episode>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
 </channel>
 </rss>
